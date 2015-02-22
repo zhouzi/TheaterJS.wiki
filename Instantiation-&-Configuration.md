@@ -25,3 +25,9 @@ maxSpeed|600|Maximum delay between each characters (the greater, the slower)
         maxSpeed: 600
     });
 ```
+
+Using a custom locale (see [Keyboards & Localization](https://github.com/Zhouzi/TheaterJS/wiki/Keyboards-&-Localization) for more informations).
+
+```javascript
+    var theater = new TheaterJS({ locale: "ru" });
+```
