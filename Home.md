@@ -56,3 +56,13 @@ Include the `theater.js` or `theater.min.js` file by wether:
     </body>
 </html>
 ```
+
+# Features
+
+* HTML support within the speeches
+* Chainable methods
+* Custom locale/keyboard
+* Environment agnostic
+* Multiple actors handling
+* Easy scenario creation
+* Events support
