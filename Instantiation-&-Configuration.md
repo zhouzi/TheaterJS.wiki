@@ -10,7 +10,7 @@ name|default|description
 ----|-------|-----------
 erase|`true`|Whether or not to play the erase animation before writing the next speech.
 autoplay|`true`|If true, plays the scenario automatically. Otherwise, you'd have to call `theater.play()`
-locale|`"detect"`|Customize keyboards, see [Keyboards & Localization](#keyboards--localization).
+locale|`"detect"`|Customize keyboards, see [Keyboards & Localization](https://github.com/Zhouzi/TheaterJS/wiki/Keyboards-&-Localization).
 minSpeed|50|Minimum delay between each characters (the lower, the faster)
 maxSpeed|600|Maximum delay between each characters (the greater, the slower)
 
