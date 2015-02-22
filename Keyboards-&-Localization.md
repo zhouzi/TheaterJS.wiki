@@ -4,7 +4,7 @@ If the mistyped character is not mapped in TheaterJS (e.g. `%`), it'll use a ran
 
 By default, TheaterJS locale configuration is set to "detect" which mean it'll try to get user's language.
 If there's no support for user's language, it will fallback to "en".
-If you do not want to use the detect feature, have a look at the [Instatiation & Configuration](https://github.com/Zhouzi/TheaterJS/wiki/Instantiation-&-Configuration) page.
+If you do not want to use the detect feature, have a look at the [Instantiation & Configuration](https://github.com/Zhouzi/TheaterJS/wiki/Instantiation-&-Configuration) page.
 
 ## Example
 
