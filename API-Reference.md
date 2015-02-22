@@ -1,9 +1,3 @@
-# Summary
-
-* [describe](#describe)
-
----
-
 # `describe`
 
 In TheaterJS, you can `describe` multiple actors, each one having its own traits and "voice".
