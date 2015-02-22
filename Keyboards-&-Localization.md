@@ -18,5 +18,5 @@ For example, if you want to use the russian locale, make sure to include the `th
 
 --
 
-Available locales can be found in the `/build/locales` folder.
+Available locales can be found in the [`/build/locales`](https://github.com/Zhouzi/TheaterJS/tree/gh-pages/build/locales) folder.
 If you are interested in adding support for another language, have a look at [CONTRIBUTING.md](https://github.com/Zhouzi/TheaterJS/blob/gh-pages/CONTRIBUTING.md).
