@@ -6,7 +6,7 @@ By default, TheaterJS locale configuration is set to "detect" which mean it'll t
 If there's no support for user's language, it will fallback to "en".
 If you do not want to use the detect feature, have a look at the [Instatiation & Configuration](https://github.com/Zhouzi/TheaterJS/wiki/Instantiation-&-Configuration) page.
 
-# Custom locale
+## Example
 
 For example, if you want to use the russian locale, make sure to include the `theater.run.js` or `theater.ru.min.js` file.
 
@@ -16,6 +16,7 @@ For example, if you want to use the russian locale, make sure to include the `th
 <script>var theater = new TheaterJS({ locale: "ru" });</script>
 ```
 
-Currently supported locales are available in the `/build/locales` folder.
+--
 
+Available locales can be found in the `/build/locales` folder.
 If you are interested in adding support for another language, have a look at [CONTRIBUTING.md](https://github.com/Zhouzi/TheaterJS/blob/gh-pages/CONTRIBUTING.md).
