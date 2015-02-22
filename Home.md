@@ -13,6 +13,7 @@ Include the `theater.js` or `theater.min.js` file by wether:
 
 * Downloading the files in the `/build` folder of this repository
 * Using `bower install theaterjs`
+* Using jsDeliver CDN: `//cdn.jsdelivr.net/theaterjs/latest/theater.min.js`
 
 ```html
 <!DOCTYPE html>
