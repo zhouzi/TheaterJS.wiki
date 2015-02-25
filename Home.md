@@ -70,6 +70,7 @@ Include the `theater.js` or `theater.min.js` file by wether:
 
 # Changelog
 
+* 1.3.2 Fix `play` method
 * 1.3.1 Adding `stop` method
 * 1.3.0
   * minSpeed and maxSpeed are now configurable
