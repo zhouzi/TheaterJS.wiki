@@ -1,3 +1,5 @@
+# Deprecated, see the [README.md](https://github.com/Zhouzi/TheaterJS/blob/master/README.md) for documentation as of v2
+
 **TheaterJS** is a typing effect mimicking human behavior.
 
 * Everything you need to know is demonstrated and explained in this [codepen](http://codepen.io/Zhouzi/pen/JoRazP?editors=001).
